@@ -1,0 +1,16 @@
+# ========================================
+# Multi-Agent Example Dependencies
+# ========================================
+
+# Microsoft Agent Framework with Claude SDK
+agent-framework --pre
+agent-framework-claude --pre
+
+# Azure Identity for authentication (AzureCliCredential)
+azure-identity
+
+# Environment variable management
+python-dotenv
+
+# Anthropic SDK (used by Claude Agent SDK for Databricks integration)
+anthropic
